@@ -188,7 +188,8 @@ luminescence time-resolved or spectral images:
        :ref:`LAS X <lasx>`,
        :ref:`Luminosa <luminosa>`,
        :ref:`EzTime <eztime>`,
-       :ref:`LIFA <lifa>`
+       :ref:`LIFA <lifa>`,
+       :ref:`Photonscore.One <photonscore_one>`,
 
 | :sup:`1` Uses PhasorPy internally.
 | :sup:`2` GPL-licensed.
@@ -207,7 +208,7 @@ Details:
   It provides tools to read microscopy data in many file formats and to
   calculate, calibrate, filter, visualize, and interconvert phasor coordinates,
   lifetimes, and signals. Phasor coordinates can be exported to standard
-  formats and analyzed through cursor-based region-of-interest selection,
+  formats and analyzed through region-of-interest selection in phasor space,
   cluster detection, multi-component unmixing, FRET efficiency and
   concentration estimation.
   It is distributed under the permissive MIT license.
@@ -495,6 +496,14 @@ Details:
   `LIFA <https://lambertinstruments.com/lifa-software>`__
   is commercial software by Lambert Instruments to record and analyze
   fluorescence lifetime images, integrating all Lambert hardware.
+
+-
+  .. _photonscore_one:
+
+  `Photonscore.One <https://www.photonscore.de/one/>`__
+  is commercial software for fluorescence lifetime imaging. It provides
+  lifetime fitting, time-series analysis, and phasor plots. The software can
+  be controlled through Python calls and AI agents.
 
 -
   .. _flimfast:
